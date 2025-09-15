@@ -1,0 +1,70 @@
+﻿body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: url('https://images.unsplash.com/photo-1618596067858-0c58f3d82422?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 700px;
+  width: 90%;
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+#amount {
+  font-size: 36px;
+  font-weight: bold;
+  color: gold;
+  margin-bottom: 35px;
+}
+
+button {
+  padding: 15px 40px;
+  font-size: 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: gold;
+  color: black;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: orange;
+}
+
+.link {
+  margin-top: 25px;
+}
+
+.link a {
+  color: #00aced;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.link a:hover {
+  text-decoration: underline;
+}
